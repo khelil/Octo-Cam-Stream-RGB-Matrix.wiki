@@ -1,3 +1,5 @@
+![](https://i.imgur.com/RD7xcf4.png)
+
 # Step 1 / Inventory
 
 Here what you need :
@@ -18,3 +20,11 @@ Once it's done, you’ll have to compile the Video Viewer exec to be able to rea
 # Step 4 / Stream me baby
 
 One you’ve finished all steps, you’ll just have to execute the right command to read the stream, and the magic happen. I've ended executing this command ligne : 
+
+`sudo ./video-viewer http://192.168.0.18:8081 --led-gpio-mapping=adafruit-hat -f --led-cols=32 --led-slowdown-gpio=2`
+
+`192.168.0.18:8081` is the Octo Cam adress with the right port for streaming<br>
+`--led-gpio-mapping=adafruit-hat` specify adafruit model<br>
+`--led-cols=32` size of the led panel<br>
+`--led-slowdown-gpio=2` if you get some glitchs add this props<br>
+
